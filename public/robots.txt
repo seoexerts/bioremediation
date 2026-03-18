@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bioremediation.surge.sh/sitemap-index.xml

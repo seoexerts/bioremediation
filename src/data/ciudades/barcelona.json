@@ -1,0 +1,200 @@
+{
+  "slug": "barcelona",
+  "nombre": "Barcelona",
+  "provincia": "Barcelona",
+  "lat": 41.38546782974324,
+  "lng": 2.148681576615724,
+  "telefono": "+34 633 75 96 49",
+  "email": "seoexpertsslu@gmail.com",
+  "direccion": "C. de Provença, 75, Eixample",
+  "codigoPostal": "08029 ",
+  "zonas": [
+    "Les Corts",
+    "Sarrià-Sant Gervasi",
+    "Eixample",
+    "Gràcia",
+    "Horta-Guinardó",
+    "Nou Barris",
+    "Sant Martí",
+    "Ciutat Vella",
+    "Sants-Montjuïc",
+    "Poblenou",
+    "Barceloneta",
+    "La Mina",
+    "Trinitat Nova",
+    "Collblanc",
+    "Bon Pastor"
+  ],
+  "serviciosActivos": [
+    "limpieza-por-defuncion",
+    "retirada-de-restos-biologicos",
+    "vaciado-de-muebles-y-enseres-afectados",
+    "limpieza-y-desinfeccion-de-zonas-afectadas",
+    "tratamiento-de-ozono-para-eliminar-olores"
+  ],
+  "seoIntro": "Limpiezas por defunción en Barcelona, una ciudad con más de 5 millones de habitantes ubicada en la comarca del Barcelonés y provincia de Barcelona, ofrecemos servicios integrales y respetuosos para afrontar momentos difíciles. Nuestra empresa BioRemediation se especializa en limpieza profunda tras fallecimiento, desinfección y eliminación de olores, garantizando un ambiente limpio y seguro. Contamos con experiencia en la gestión integral de sucesiones y asistencia discreta en {ciudad} y toda la {provincia}.",
+  "metaDesc": "Limpiezas por Defunción en Barcelona — Servicios profesionales y discretos para momentos difíciles. BioRemediation: tu apoyo en {ciudad}.",
+  "ciudadesSecundarias": [
+    {
+      "nombre": "L'Hospitalet de Llobregat",
+      "slug": "lhospitalet-de-llobregat",
+      "seoIntro": "Limpiezas por defunción en L'Hospitalet de Llobregat. Con una población cercana a 250.000 habitantes y perteneciente a la comarca del Baix Llobregat, nuestro equipo de BioRemediation proporciona soluciones integrales de limpieza tras fallecimiento en {provincia}. Ofrecemos apoyo emocional y profesional.",
+      "metaDesc": "Limpiezas por defunción en L'Hospitalet — Asesoramiento personalizado | BioRemediation",
+      "zonas": [
+        "Collblanc",
+        "La Torrassa",
+        "Bellvitge",
+        "San Josep",
+        "Les Vines i Vilbaïssam",
+        "Ciutat Meridiana",
+        "Pubilla Cases",
+        "Cadí"
+      ],
+      "serviciosActivos": [
+        "limpieza-por-defuncion",
+        "retirada-de-restos-biologicos",
+        "vaciado-de-muebles-y-enseres-afectados",
+        "limpieza-y-desinfeccion-de-zonas-afectadas",
+        "tratamiento-de-ozono-para-eliminar-olores"
+      ]
+    },
+    {
+      "nombre": "Badalona",
+      "slug": "badalona",
+      "seoIntro": "Limpiezas por defunción en Badalona. Esta ciudad de la comarca del Vallès Oriental, con más de 218.000 habitantes, requiere un servicio especializado como el que ofrece BioRemediation en {provincia}. Nos encargamos de cada detalle para facilitar los momentos difíciles.",
+      "metaDesc": "Limpiezas por defunción en Badalona — Limpieza integral y respetuosa | BioRemediation",
+      "zonas": [
+        "Centre",
+        "El Pedreguer",
+        "Collègia",
+        "La Inferneta",
+        "Sant Andreu",
+        "Rocafort",
+        "Montigalà",
+        "Dolors dels Verges"
+      ],
+      "serviciosActivos": [
+        "limpieza-por-defuncion",
+        "retirada-de-restos-biologicos",
+        "vaciado-de-muebles-y-enseres-afectados",
+        "limpieza-y-desinfeccion-de-zonas-afectadas",
+        "tratamiento-de-ozono-para-eliminar-olores"
+      ]
+    },
+    {
+      "nombre": "Sant Adrià de Besòs",
+      "slug": "sant-adria-de-besos",
+      "seoIntro": "Limpiezas por defunción en Sant Adrià de Besòs. Situada en la comarca del Barcelonés, esta ciudad con más de 84.000 habitantes necesita servicios especializados como los que brinda BioRemediation en {provincia}.  Nuestra prioridad es el respeto y la discreción.",
+      "metaDesc": "Limpiezas por defunción en Sant Adrià — Servicio profesional y confidencial | BioRemediation",
+      "zonas": [
+        "La Barceloneta",
+        "Simonticola",
+        "Via Brava",
+        "Fondo",
+        "Les Corts",
+        "Can Padró",
+        "Salut",
+        "Marinanya"
+      ],
+      "serviciosActivos": [
+        "limpieza-por-defuncion",
+        "retirada-de-restos-biologicos",
+        "vaciado-de-muebles-y-enseres-afectados",
+        "limpieza-y-desinfeccion-de-zonas-afectadas",
+        "tratamiento-de-ozono-para-eliminar-olores"
+      ]
+    },
+    {
+      "nombre": "Esplugues de Llobregat",
+      "slug": "esplugues-de-llobregat",
+      "seoIntro": "Limpiezas por defunción en Esplugues de Llobregat.  En esta ciudad del Baix Llobregat, con más de 97.000 habitantes, BioRemediation ofrece servicios profesionales y comprensivos de limpieza tras fallecimiento en {provincia}. Contamos con un equipo cualificado para atender cada necesidad.",
+      "metaDesc": "Limpiezas por defunción en Esplugues — Atención personalizada y profesional | BioRemediation",
+      "zonas": [
+        "Centre",
+        "Font Rodona",
+        "Can Petit",
+        "Collblanc",
+        "Montanya",
+        "Les Planes",
+        "Riera Blanca",
+        "El Pedral"
+      ],
+      "serviciosActivos": [
+        "limpieza-por-defuncion",
+        "retirada-de-restos-biologicos",
+        "vaciado-de-muebles-y-enseres-afectados",
+        "limpieza-y-desinfeccion-de-zonas-afectadas",
+        "tratamiento-de-ozono-para-eliminar-olores"
+      ]
+    },
+    {
+      "nombre": "Cornellà de Llobregat",
+      "slug": "cornella-de-llobregat",
+      "seoIntro": "Limpiezas por defunción en Cornellà de Llobregat.  Con una población superior a 104.000 habitantes y situada en la comarca del Baix Llobregat, BioRemediation es tu solución confiable para servicios de limpieza tras fallecimiento en {provincia}. Ofrecemos un trato cercano y respetuoso.",
+      "metaDesc": "Limpiezas por defunción en Cornellà — Soluciones integrales y discretas | BioRemediation",
+      "zonas": [
+        "Centre",
+        "Les Planes",
+        "Sant Ildefons",
+        "Barberà del Vallès",
+        "Molí d'Espanya",
+        "Can Castellet",
+        "La Ribera",
+        "Villeverde"
+      ],
+      "serviciosActivos": [
+        "limpieza-por-defuncion",
+        "retirada-de-restos-biologicos",
+        "vaciado-de-muebles-y-enseres-afectados",
+        "limpieza-y-desinfeccion-de-zonas-afectadas",
+        "tratamiento-de-ozono-para-eliminar-olores"
+      ]
+    },
+    {
+      "nombre": "Santa Coloma de Gramenet",
+      "slug": "santa-coloma-de-gramenet",
+      "seoIntro": "Limpiezas por defunción en Santa Coloma de Gramenet. Esta ciudad del Vallès Occidental, con más de 108.000 habitantes, confía en BioRemediation para servicios especializados de limpieza tras fallecimiento en {provincia}.  Nos adaptamos a tus necesidades y te brindamos apoyo.",
+      "metaDesc": "Limpiezas por defunción en Santa Coloma — Servicio rápido y eficiente | BioRemediation",
+      "zonas": [
+        "Centre",
+        "Collblanc",
+        "Plaça de la Vila",
+        "La Bruguera",
+        "Torrent Major",
+        "Can Bacardí",
+        "Les Contentes",
+        "Sant Pere"
+      ],
+      "serviciosActivos": [
+        "limpieza-por-defuncion",
+        "retirada-de-restos-biologicos",
+        "vaciado-de-muebles-y-enseres-afectados",
+        "limpieza-y-desinfeccion-de-zonas-afectadas",
+        "tratamiento-de-ozono-para-eliminar-olores"
+      ]
+    },
+    {
+      "nombre": "Mataró",
+      "slug": "mataro",
+      "seoIntro": "Limpiezas por defunción en Mataró.  Ubicada en la comarca del Maresme y con una población cercana a 125.000 habitantes, BioRemediation ofrece servicios de limpieza tras fallecimiento profesionales y respetuosos en {provincia}. Nuestro objetivo es aliviar tu carga emocional.",
+      "metaDesc": "Limpiezas por defunción en Mataró — Desinfección profesional y discreta | BioRemediation",
+      "zonas": [
+        "Centre",
+        "El Molí",
+        "Pont d'en Palos",
+        "Rocafort",
+        "La Plana",
+        "Les Ermites",
+        "Baix Empordà",
+        "Majaronera"
+      ],
+      "serviciosActivos": [
+        "limpieza-por-defuncion",
+        "retirada-de-restos-biologicos",
+        "vaciado-de-muebles-y-enseres-afectados",
+        "limpieza-y-desinfeccion-de-zonas-afectadas",
+        "tratamiento-de-ozono-para-eliminar-olores"
+      ]
+    }
+  ]
+}
